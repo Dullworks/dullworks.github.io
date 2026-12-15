@@ -182,7 +182,8 @@ p {
   margin: 0;
 }
 
-#product-list {
+#product-list,
+#laser-list {
   display: flex;
   flex-direction: column;
   gap: 0.9rem;
