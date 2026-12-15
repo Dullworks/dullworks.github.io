@@ -102,5 +102,77 @@
     "image": "images/holiday-thank-you-kit/cover.jpg",
     "image_alt": "Cover for the Holiday Thank-You Kit, showing name-printed gift card holders that say To, a thank-you line and From.",
     "status": "live"
+  },
+  {
+    "name": "Dullworks Laser Pack (6 designs)",
+    "slug": "laser-pack",
+    "description": "Six flat-pack designs: phone and card stand, divided desk tray, coaster holder with six coasters, cable tidy, two-step display riser and napkin holder. SVG and DXF in millimetres. Designs 2 to 6 in 3 mm, 1/8 in, 4 mm, 6 mm and 1/4 in; stand in 3 mm, 1/8 in and 6 mm. Drawn for 0.15 mm kerf. Checked by software. Test on scrap first. Digital download. All sales are final, no refunds.",
+    "price": 14,
+    "currency": "USD",
+    "buy_url": "https://buy.stripe.com/9B65kD5px2euaCe5h2aZi0e",
+    "page": "laser-pack.html",
+    "image": "images/laser-pack/cover.png",
+    "image_alt": "Cover for the Dullworks Laser Pack: cut layouts and assembled drawings for a phone and card stand, divided desk tray, coaster holder, cable tidy, display riser and napkin holder. Generated from the cut files, not a photo.",
+    "status": "live"
+  },
+  {
+    "name": "Divided Desk Tray (Laser File)",
+    "slug": "laser-divided-desk-tray",
+    "description": "Divided desk tray with three compartments, 7 flat parts that slot together. SVG and DXF in millimetres, in 3 mm, 1/8 in, 4 mm, 6 mm and 1/4 in sheet. About 180 x 92 x 35 mm. Drawn for 0.15 mm kerf; measure your sheet. Checked by software. Test on scrap first. Digital download. All sales are final, no refunds.",
+    "price": 4,
+    "currency": "USD",
+    "buy_url": "https://buy.stripe.com/14A14n3hpbP44dQ38UaZi09",
+    "page": "laser-divided-desk-tray.html",
+    "image": "images/laser-divided-desk-tray/cover.png",
+    "image_alt": "Cover for the Divided Desk Tray (Laser File): a cut layout of the base, two long walls, two end walls and two dividers, beside an assembled drawing of a three-compartment tray. Generated from the cut files, not a photo.",
+    "status": "live"
+  },
+  {
+    "name": "Coaster Holder with Coasters (Laser File)",
+    "slug": "laser-coaster-holder",
+    "description": "Coaster holder, 5 flat parts, plus six 90 mm square coasters. SVG and DXF in millimetres, in 3 mm, 1/8 in, 4 mm, 6 mm and 1/4 in sheet. Holder about 117 x 45 x 48 mm in 3 mm. Drawn for 0.15 mm kerf; measure your sheet. Checked by software. Test on scrap first. Digital download. All sales are final, no refunds.",
+    "price": 4,
+    "currency": "USD",
+    "buy_url": "https://buy.stripe.com/cNi6oH6tBbP411E4cYaZi0a",
+    "page": "laser-coaster-holder.html",
+    "image": "images/laser-coaster-holder/cover.png",
+    "image_alt": "Cover for the Coaster Holder with Coasters (Laser File): cut layouts for the holder and six square coasters, beside an assembled drawing of the holder with coasters. Generated from the cut files, not a photo.",
+    "status": "live"
+  },
+  {
+    "name": "Cable Tidy (Laser File)",
+    "slug": "laser-cable-tidy",
+    "description": "Desk cable tidy with five cable notches, 4 flat parts that slot together. SVG and DXF in millimetres, in 3 mm, 1/8 in, 4 mm, 6 mm and 1/4 in sheet. About 130 x 60 x 53 mm. Drawn for 0.15 mm kerf; measure your sheet. Checked by software. Test on scrap first. Digital download. All sales are final, no refunds.",
+    "price": 4,
+    "currency": "USD",
+    "buy_url": "https://buy.stripe.com/8x23cv6tB4mC39M8teaZi0b",
+    "page": "laser-cable-tidy.html",
+    "image": "images/laser-cable-tidy/cover.png",
+    "image_alt": "Cover for the Cable Tidy (Laser File): a cut layout of the base, comb and two feet, beside an assembled drawing of a desk cable tidy with five notches. Generated from the cut files, not a photo.",
+    "status": "live"
+  },
+  {
+    "name": "Display Riser (Laser File)",
+    "slug": "laser-display-riser",
+    "description": "Two-step display riser with two shelves, 6 flat parts that slot together. SVG and DXF in millimetres, in 3 mm, 1/8 in, 4 mm, 6 mm and 1/4 in sheet. About 150 x 100 x 70 mm. Drawn for 0.15 mm kerf; measure your sheet. Checked by software. Test on scrap first. Digital download. All sales are final, no refunds.",
+    "price": 4,
+    "currency": "USD",
+    "buy_url": "https://buy.stripe.com/9B6dR9dW3dXc5hU9xiaZi0c",
+    "page": "laser-display-riser.html",
+    "image": "images/laser-display-riser/cover.png",
+    "image_alt": "Cover for the Display Riser (Laser File): a cut layout of two sides, a front panel, a back panel and two shelves, beside an assembled drawing of a two-step riser. Generated from the cut files, not a photo.",
+    "status": "live"
+  },
+  {
+    "name": "Napkin Holder (Laser File)",
+    "slug": "laser-napkin-holder",
+    "description": "Napkin holder for folded napkins up to about 165 mm wide, 4 flat parts that slot together. SVG and DXF in millimetres, in 3 mm, 1/8 in, 4 mm, 6 mm and 1/4 in sheet. About 200 x 74 x 88 mm. Drawn for 0.15 mm kerf; measure your sheet. Checked by software. Test on scrap first. Digital download. All sales are final, no refunds.",
+    "price": 4,
+    "currency": "USD",
+    "buy_url": "https://buy.stripe.com/00wdR94lt2eu6lY38UaZi0d",
+    "page": "laser-napkin-holder.html",
+    "image": "images/laser-napkin-holder/cover.png",
+    "image_alt": "Cover for the Napkin Holder (Laser File): a cut layout of two panels and two braces, beside an assembled drawing of the holder. Generated from the cut files, not a photo.",
+    "status": "live"
   }
 ]
